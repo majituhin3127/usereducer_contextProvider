@@ -1,11 +1,18 @@
+// App.js
 import React from "react";
-import "./style.css";
+import CartProvider from "./CartProvider";
+import Navbar from "./Navbar";
+import ProductList from "./ProductList";
+import Cart from "./Cart";
 
-export default function App() {
+const App = () => {
   return (
-    <div>
-      <h1>Hello StackBlitz!</h1>
-      <p>Start editing to see some magic happen :)</p>
-    </div>
+    <CartProvider>
+      <Navbar />
+      <ProductList />
+      <Cart />
+    </CartProvider>
   );
-}
+};
+
+export default App;
